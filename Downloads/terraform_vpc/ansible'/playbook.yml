@@ -1,0 +1,9 @@
+---
+- name: Install Git only
+  hosts: bastion,private
+  become: true
+  tasks:
+    - name: Install Git
+      dnf:
+        name: git
+        state: present
